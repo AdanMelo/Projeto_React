@@ -1,0 +1,34 @@
+.header {
+  background-color: #1e293b;
+  border-bottom: 2px solid #ec4899;
+  padding: 18px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #38bdf8;
+  letter-spacing: 1px;
+}
+
+.lista {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.link {
+  color: #f1f5f9;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.link:hover {
+  color: #ec4899;
+}
